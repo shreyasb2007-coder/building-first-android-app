@@ -1,0 +1,6 @@
+{
+  "name": "Space Escape Runner",
+  "description": "An action-packed cosmic runner game where you dodge space obstacles and survive the cosmic escape.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
